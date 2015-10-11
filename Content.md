@@ -15,24 +15,24 @@
 1. Meticulous
 1. Outgoing
 1. Organized
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
+1. Active
+1. Tactful
+1. Resourceful
+1. Artistic
+1. Energetic
+1. Sincere
+1. Realistic
+1. Pragmatic
+1. Talkative
+1. Sentimental
+1. Attentive
+1. Sassy
+1. Circumspective
+1. Contemplative
+1. Beautiful
+1. Capable
+1. Nervous
+1. Flaky
 1. 
 1. 
 1. 

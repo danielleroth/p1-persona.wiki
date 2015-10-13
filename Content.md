@@ -27,20 +27,20 @@
 1. Sentimental
 1. Attentive
 1. Sassy
-1. Circumspective
+1. Sarcastic
 1. Contemplative
 1. Beautiful
 1. Capable
 1. Imaginative
 1. Easily Distracted
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
+1. Emotional
+1. Nervous
+1. Stubborn
+1. Self-critical
+1. Friendly
+1. Gluttonous
+1. Flexible
+1. Adventurous
 1. 
 1. 
 1. 

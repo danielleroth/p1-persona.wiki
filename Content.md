@@ -45,8 +45,7 @@
 1. Sweet
 1. Honest
 1. Married
-1. 
-1. 
-1. 
-1. 
-
+1. Treasured
+1. Principled
+1. Scrupulous
+1. Generous

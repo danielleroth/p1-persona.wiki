@@ -41,10 +41,10 @@
 1. Gluttonous
 1. Flexible
 1. Adventurous
-1. 
-1. 
-1. 
-1. 
+1. Skilled
+1. Sweet
+1. Honest
+1. Married
 1. 
 1. 
 1. 

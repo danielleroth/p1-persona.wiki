@@ -31,8 +31,8 @@
 1. Contemplative
 1. Beautiful
 1. Capable
-1. Nervous
-1. Flaky
+1. Imaginative
+1. Easily Distracted
 1. 
 1. 
 1. 
